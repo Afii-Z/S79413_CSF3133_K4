@@ -1,0 +1,356 @@
+/* Basic page setup and smooth anchor scrolling. */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding-left: 190px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f7f9f8;
+}
+
+/* Fixed vertical navigation stays on the left side of the page. */
+.side-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 170px;
+    height: 100vh;
+    padding: 28px 14px;
+    background-color: #153f35;
+}
+
+.side-nav a {
+    padding: 11px 13px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.25s ease;
+}
+
+.side-nav a:hover {
+    background-color: #31836a;
+}
+
+/* Hero banner image and centred rgba text overlay. */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 340px;
+    overflow: hidden;
+}
+
+.hero > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max-content;
+    max-width: 90%;
+    padding: 18px 28px;
+    color: #fff;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.58);
+    border-radius: 10px;
+    transform: translate(-50%, -50%);
+}
+
+.hero-overlay h1 {
+    margin: 0 0 6px;
+    font-size: 2.5rem;
+}
+
+.hero-overlay p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* Shared layout for the content sections. */
+.section {
+    padding: 32px;
+    scroll-margin-top: 20px;
+}
+
+.section h2 {
+    margin-top: 0;
+    color: #153f35;
+    text-align: center;
+}
+
+.about-section {
+    background-color: #fff;
+}
+
+/* Coach profile card and round profile image. */
+.coach-section {
+    background-color: #eaf2ee;
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 26px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.coach-image {
+    flex: 0 0 170px;
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-details h3 {
+    margin: 0;
+    color: #153f35;
+    font-size: 1.5rem;
+}
+
+.coach-title {
+    margin: 3px 0 10px;
+    color: #398064;
+    font-weight: bold;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 14px 0;
+}
+
+.social-links a {
+    color: #176b50;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+.contact-button,
+#submit-button {
+    display: inline-block;
+    padding: 10px 18px;
+    color: #fff;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #247653;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact-button:hover,
+#submit-button:hover {
+    background-color: #174d37;
+}
+
+/* Join section uses a background image behind the membership form. */
+.join-section {
+    background-color: #fff;
+}
+
+.join-background {
+    padding: 35px 18px;
+    background-image: url("gym.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 12px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 570px;
+    margin: 0 auto;
+    padding: 26px;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+}
+
+.form-card h3 {
+    margin-top: 0;
+    color: #153f35;
+    text-align: center;
+}
+
+.form-card > p {
+    text-align: center;
+}
+
+/* Progress bar and percentage text. */
+.progress-area {
+    margin: 20px 0;
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.progress-track {
+    width: 100%;
+    height: 18px;
+    overflow: hidden;
+    background-color: #dce4df;
+    border-radius: 20px;
+}
+
+.progress-fill {
+    width: 0;
+    height: 100%;
+    background-color: #269b68;
+    border-radius: 20px;
+    transition: width 0.25s ease;
+}
+
+#progress-message {
+    margin: 7px 0 0;
+    color: #245b43;
+    font-size: 0.92rem;
+}
+
+/* Form labels, inputs and required field styling. */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-height: 42px;
+    padding: 9px 11px;
+    font: inherit;
+    background-color: #fff;
+    border: 1px solid #aab8af;
+    border-radius: 5px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #398064;
+    border-color: #398064;
+}
+
+#form-message {
+    margin-bottom: 0;
+    font-weight: bold;
+    color: #176b50;
+}
+
+footer {
+    padding: 18px;
+    color: #fff;
+    text-align: center;
+    background-color: #153f35;
+}
+
+/* Responsive layout: navigation moves to the top on narrow screens. */
+@media (max-width: 767px) {
+    body {
+        padding-top: 62px;
+        padding-left: 0;
+    }
+
+    .side-nav {
+        top: 0;
+        left: 0;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+        height: auto;
+        padding: 8px;
+    }
+
+    .side-nav a {
+        padding: 8px 12px;
+    }
+
+    .hero {
+        position: relative;
+        width: 100%;
+        height: 340px;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    /* Semi-transparent text overlay */
+    .hero-overlay {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        color: white;
+        text-align: center;
+        padding: 20px 30px;
+
+        background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-overlay h1 {
+        font-size: 1.8rem;
+    }
+
+    .section {
+        padding: 22px 16px;
+    }
+
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .join-background {
+        padding: 18px 10px;
+    }
+
+    .form-card {
+        padding: 20px 16px;
+    }
+}

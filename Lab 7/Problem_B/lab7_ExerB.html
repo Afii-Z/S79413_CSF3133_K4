@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+    <script src="lab7_ExerB.js" defer></script>
+</head>
+<body>
+    <!-- Fixed side navigation: links jump to the three main sections. -->
+    <nav class="side-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <main>
+        <!-- Full-width banner with a centred semi-transparent text overlay. -->
+        <header class="hero" id="about">
+            <img src="fitness-banner.jpg" alt="Students exercising together">
+            <div class="hero-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Together. Healthier Forever.</p>
+            </div>
+        </header>
+
+        <!-- About section introduces the student fitness club. -->
+        <section class="section about-section">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is a student fitness club that encourages an active,
+                healthy and balanced lifestyle. Join our community to take part
+                in group workouts, fitness challenges and fun activities.
+            </p>
+            <p>
+                Whether you are a beginner or an experienced athlete, everyone
+                is welcome. Set your goals, stay motivated and improve together!
+            </p>
+        </section>
+
+        <!-- Coach profile card with a round photo and social media links. -->
+        <section class="section coach-section" id="coach">
+            <h2>Meet Our Coach</h2>
+            <article class="profile-card">
+                <img class="coach-image" src="coach.jpg" alt="KampusFit fitness coach">
+                <div class="profile-details">
+                    <h3>Alex Morgan</h3>
+                    <p class="coach-title">Certified Fitness Coach</p>
+                    <p>
+                        Alex helps members build confidence, improve fitness
+                        and develop safe, effective exercise habits.
+                    </p>
+                    <div class="social-links" aria-label="Coach social media">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    </div>
+                    <a class="contact-button" href="#join">Contact</a>
+                </div>
+            </article>
+        </section>
+
+        <!-- Join section: the sign-up form is displayed over a background image. -->
+        <section class="section join-section" id="join">
+            <h2>Join KampusFit</h2>
+            <div class="join-background">
+                <div class="form-card">
+                    <h3>Membership Sign-up</h3>
+                    <p>Complete all four fields to get ready to submit.</p>
+
+                    <!-- Progress is updated by JavaScript as each field is filled. -->
+                    <div class="progress-area">
+                        <div class="progress-heading">
+                            <span>Form completion</span>
+                            <span id="progress-text">0%</span>
+                        </div>
+                        <div class="progress-track"
+                             id="progress-track"
+                             role="progressbar"
+                             aria-label="Form completion"
+                             aria-valuemin="0"
+                             aria-valuemax="100"
+                             aria-valuenow="0">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <p id="progress-message" aria-live="polite">Complete the form to reach 100%.</p>
+                    </div>
+
+                    <form id="membership-form">
+                        <div class="form-group">
+                            <label for="member-name">Full name</label>
+                            <input type="text" id="member-name" name="name"
+                                   placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="member-email">E-mail</label>
+                            <input type="email" id="member-email" name="email"
+                                   placeholder="example@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="member-phone">Phone number</label>
+                            <input type="tel" id="member-phone" name="phone"
+                                   placeholder="e.g. 0123456789" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="member-activity">Preferred activity</label>
+                            <select id="member-activity" name="activity" required>
+                                <option value="">-- Select an activity --</option>
+                                <option value="Gym Training">Gym Training</option>
+                                <option value="Yoga">Yoga</option>
+                                <option value="Running">Running</option>
+                                <option value="Group Workout">Group Workout</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" id="submit-button">Submit Registration</button>
+                        <p id="form-message" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer at the bottom of the page. -->
+    <footer>
+        <p>&copy; 2026 KampusFit Club. Stay active and keep moving!</p>
+    </footer>
+</body>
+</html>
