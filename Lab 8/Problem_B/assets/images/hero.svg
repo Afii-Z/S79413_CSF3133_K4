@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-labelledby="title desc">
+<title id="title">TechZone laptop illustration</title>
+<desc id="desc">A simple purple laptop on a dark purple background with a yellow circle.</desc>
+<rect x="18" y="18" width="564" height="344" rx="24" fill="#21164b"/>
+<circle cx="485" cy="92" r="30" fill="#ffc629"/>
+<rect x="155" y="105" width="290" height="190" rx="14" fill="#6c2bd9"/>
+<rect x="173" y="123" width="254" height="154" rx="7" fill="#c7b2ff"/>
+<path d="M115 310h370l-22 23H137z" fill="#f7f4ff"/>
+<rect x="260" y="310" width="120" height="7" rx="3.5" fill="#b7a6df"/>
+</svg>
