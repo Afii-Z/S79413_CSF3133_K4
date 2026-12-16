@@ -1,0 +1,221 @@
+/* 1. Theme variables and global page styles */
+:root {
+    --bs-primary: #6c2bd9;
+    --tech-purple: #6c2bd9;
+    --tech-purple-dark: #35136f;
+    --tech-yellow: #ffc629;
+    --bs-body-font-family: "Nunito Sans", Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Nunito Sans", Arial, sans-serif;
+    color: #25213a;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-family: "Poppins", sans-serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* 2. Navigation bar */
+.tech-navbar {
+    background-color: var(--tech-purple);
+}
+
+.tech-navbar .navbar-brand {
+    font-size: 1.25rem;
+    color: #fff;
+}
+
+.tech-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.82);
+    margin-left: 0.35rem;
+}
+
+.tech-navbar .nav-link:hover,
+.tech-navbar .nav-link.active {
+    color: var(--tech-yellow);
+}
+
+.tech-navbar .nav-link.active {
+    border-bottom: 2px solid var(--tech-yellow);
+}
+
+/* 3. Cart button and item count badge */
+.btn-cart {
+    background-color: var(--tech-yellow);
+    color: #25164a;
+    font-weight: 800;
+    border: 0;
+}
+
+.btn-cart:hover {
+    background-color: #ffdb70;
+    color: #25164a;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    min-width: 19px;
+    height: 19px;
+    padding: 1px 5px;
+    border-radius: 50%;
+    background: #fff;
+    color: #28134f;
+    font-size: 0.72rem;
+    line-height: 17px;
+}
+
+/* 4. Hero banner */
+.hero-section {
+    color: #fff;
+    padding: 4.5rem 0;
+    background: linear-gradient(115deg, var(--tech-purple-dark), var(--tech-purple));
+}
+
+.hero-copy h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.hero-copy p {
+    max-width: 490px;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 430px;
+    max-height: 280px;
+    object-fit: contain;
+}
+
+/* 5. Reusable theme button */
+.btn-theme {
+    background-color: var(--tech-yellow);
+    color: #25164a;
+    border: 1px solid var(--tech-yellow);
+    font-weight: 800;
+    padding: 0.55rem 1rem;
+}
+
+.btn-theme:hover,
+.btn-theme:focus {
+    background-color: #ffdb70;
+    border-color: #ffdb70;
+    color: #25164a;
+}
+
+/* 6. Product heading and cards */
+.section-heading h2,
+.contact-section h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    display: inline-block;
+    border-bottom: 3px solid var(--tech-yellow);
+    padding-bottom: 0.35rem;
+}
+
+.section-note {
+    color: #777;
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+.product-card {
+    border: 1px solid #e5e1ec;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-picture {
+    min-height: 150px;
+    width: 100%;
+}
+
+.picture-mouse {
+    background: linear-gradient(120deg, #c4a9ff, #7134d8);
+}
+
+.picture-hub {
+    background: linear-gradient(120deg, #ffbf35, #8a3cbd);
+}
+
+.picture-stand {
+    background: linear-gradient(120deg, #aab9f4, #20194e);
+}
+
+.product-card .card-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.product-card .card-text {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.product-price {
+    color: var(--tech-purple);
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+/* 7. Contact form section */
+.contact-section {
+    background-color: #f5f1ff;
+}
+
+.contact-form {
+    max-width: 560px;
+    padding: 1.5rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(42, 22, 75, 0.08);
+}
+
+/* 8. Footer */
+.site-footer {
+    background-color: #21163b;
+    color: #fff;
+}
+
+/* 9. Small-screen adjustments */
+@media (max-width: 575.98px) {
+    .hero-section {
+        padding: 3rem 0;
+        text-align: center;
+    }
+
+    .hero-copy p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        max-width: 300px;
+    }
+
+    .tech-navbar .nav-link.active {
+        display: inline-block;
+    }
+}
