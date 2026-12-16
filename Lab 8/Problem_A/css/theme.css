@@ -1,0 +1,220 @@
+/* Pantai Permai Resort theme */
+:root {
+  --brand: #0e7490;
+  --bs-primary: #0e7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --brand-dark: #0b3c49;
+  --brand-sand: #fdf6e7;
+  --brand-accent: #f2b544;
+  --bs-body-font-family: 'Poppins', sans-serif;
+  --bs-body-color: #22333b;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+.resort-navbar {
+  background-color: var(--brand);
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.brand-logo {
+  display: inline-block;
+  color: var(--brand-dark);
+  background-color: var(--brand-accent);
+  border-radius: 50%;
+  width: 27px;
+  height: 27px;
+  text-align: center;
+}
+
+.navbar .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+.btn-brand {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 600;
+}
+
+.btn-brand:hover {
+  background-color: #e4a52e;
+  border-color: #e4a52e;
+  color: var(--brand-dark);
+}
+
+.hero-slide {
+  min-height: 500px;
+  /* Keep Bootstrap's display rules for carousel-item intact. */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, .45);
+}
+
+.hero-slide .hero-content {
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-one {
+  background-image: linear-gradient(120deg, rgba(14,116,144,.88), rgba(11,60,73,.94));
+}
+
+.hero-two {
+  background-image: linear-gradient(120deg, rgba(11,60,73,.78), rgba(14,116,144,.78)), linear-gradient(135deg, #9bd6d6, #0e7490);
+}
+
+.hero-three {
+  background-image: linear-gradient(120deg, rgba(11,60,73,.82), rgba(14,116,144,.75)), linear-gradient(135deg, #f2b544, #0e7490);
+}
+
+.hero-content {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.hero-content h1, .hero-content h2 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  margin-bottom: 1.5rem;
+}
+
+.section-padding {
+  padding: 4rem 0;
+}
+
+.section-title {
+  color: var(--brand-dark);
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  margin: .7rem auto 0;
+}
+
+.section-title.text-start::after {
+  margin-left: 0;
+}
+
+.about-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: .5rem;
+}
+
+.sand-section {
+  background-color: var(--brand-sand);
+}
+
+.room-card {
+  overflow: hidden;
+  border: 1px solid rgba(11,60,73,.15);
+}
+
+.room-picture {
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-garden {
+  background-image: linear-gradient(135deg, #9bd8d9, #0e7490);
+}
+
+.room-sea {
+  background-image: linear-gradient(120deg, #f2b544, #6dbfc5, #0b3c49);
+}
+
+.room-chalet {
+  background-image: linear-gradient(135deg, #b7dce0, #3b8294, #0b3c49);
+}
+
+.room-card .card-title {
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.room-card .card-text {
+  font-size: .85rem;
+}
+
+.featured-room {
+  border: 2px solid var(--brand);
+}
+
+.badge-popular {
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+}
+
+.accordion-button:not(.collapsed) {
+  color: var(--brand-dark);
+  background-color: #e8f4f3;
+}
+
+.site-footer {
+  background-color: var(--brand-dark);
+  color: white;
+  padding: 3rem 0 1.5rem;
+  font-size: .88rem;
+}
+
+.footer-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: .9rem;
+  font-weight: 600;
+}
+
+.site-footer a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: .35rem;
+}
+
+.site-footer a:hover {
+  color: var(--brand-accent);
+}
+
+@media (max-width: 767.98px) {
+  .hero-slide {
+    min-height: 420px;
+  }
+
+  .hero-slide .hero-content {
+    min-height: 420px;
+  }
+
+  .hero-content h1, .hero-content h2 {
+    font-size: 2.3rem;
+  }
+
+  .section-padding {
+    padding: 3rem 0;
+  }
+
+  .navbar .nav-link.active {
+    border-bottom: 0;
+  }
+}
